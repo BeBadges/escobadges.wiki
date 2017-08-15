@@ -2,8 +2,10 @@
 badgebuilder
 |- language selector
 |- badge preview
+|- top navigation bar
 |- badge info
-    |- search box with typeahead
+    |- select skill
+        |- search box with type ahead instead of search button
     |- issuer details
     |- customize with issuer logo and color
         |- colorpicker
